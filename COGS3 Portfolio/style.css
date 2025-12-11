@@ -1,0 +1,283 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Georgia, "Times New Roman", Times, serif;
+}
+body {
+  min-height: 100vh;
+  background: url("images/bluebackground.png");
+  background-size: cover;
+  background-position: center;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  padding: 20px 100px;
+  background: transparent;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+}
+.logo {
+  font-size: 32px;
+  color: white;
+  text-decoration: none;
+}
+
+.navbar a {
+  position: relative;
+  font-size: 18px;
+  color: white;
+  font-weight: 500;
+  text-decoration: none;
+  margin-left: 40px;
+}
+
+.navbar a::before {
+  content: "";
+  position: absolute;
+  top: 100%;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background: white;
+  transition: 0.3s;
+}
+
+.navbar a:hover::before {
+  width: 100%;
+}
+
+.main-header h1 {
+  left: 0;
+  line-height: 200px;
+  margin-top: -100px;
+  position: absolute;
+  text-align: center;
+  top: 50%;
+  width: 100%;
+  color: white;
+}
+
+.main-header h2 {
+  left: 0;
+  line-height: 200px;
+  margin-top: -100px;
+  position: absolute;
+  text-align: center;
+  top: 55%;
+  width: 100%;
+  color: white;
+}
+
+.about-container {
+  margin-top: 200px;
+  text-align: center;
+  padding: 20px;
+}
+
+.about-photo {
+  width: 250px;
+  height: 250px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+  margin: 0 auto;
+}
+
+.about-title {
+  margin-top: 40px;
+  font-size: 28px;
+  font-weight: normal;
+  color: #ffffff;
+}
+
+.about-text {
+  max-width: 650px;
+  margin: 25px auto;
+  line-height: 1.7;
+  font-size: 17px;
+  color: rgb(144, 195, 239);
+}
+
+.carousel {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  overflow-x: auto;
+  scroll-snap-type: x mandatory;
+  padding: 40px 0;
+  gap: 30px;
+}
+
+.carousel:-webkit-scrollbar {
+  display: none;
+}
+
+.carousel-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  width: 100%;
+  overflow-x: auto;
+}
+
+.carousel-track {
+  display: flex;
+  gap: 30px;
+  padding: 0 20px;
+}
+
+.card {
+  flex: 0 0 280px;
+  background: #ffffff;
+  backdrop-filter: blur (10px);
+  scroll-snap-align: center;
+  border-radius: 20px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #000000;
+  box-shadow: 0 10px 25px rgba (0, 0, 0, 0.1);
+  transition: transform 0.3 ease, box-shadow 0.3 ease;
+}
+
+.card:hover {
+  transform: scale(1.1);
+  box-shadow: 0 20px 35px rgba(0, 0, 0, 0.35);
+}
+
+.card img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 18px;
+}
+
+.card h3 {
+  margin: 15px;
+  font-size: 18px;
+}
+
+.card p {
+  margin: 0 15px 20px 15px;
+  opacity: 0.8;
+}
+
+.carousel a {
+  width: 250px;
+  height: 300px;
+  background: white;
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 15px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+}
+
+.carousel a img {
+  width: 100%;
+  height: 150px;
+  object-fit: cover;
+  border-radius: 8px;
+}
+
+body.contact-page {
+  background: #f8f8f8;
+  color: #111;
+  font-family: Cambria, Cochin, Georgia, Times, "Times New Roman", serif;
+  color: #ffffff;
+}
+
+.contact-section {
+  position: relative;
+  padding: 80px 50px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+}
+
+.main-title {
+  font-size: 90px;
+  font-weight: 600;
+  margin: 0;
+  color: rgb(255, 255, 255);
+  margin-top: 300px;
+}
+
+.right-content {
+  padding-right: 100px;
+  color: #ffffff;
+}
+
+.intro {
+  font-size: 18px;
+  line-height: 1.5;
+  max-width: 500px;
+  margin-bottom: 40px;
+}
+
+hr {
+  margin: 40px 0;
+  border: none;
+  height: 1px;
+  background: #dcdcdc;
+  color: #ffffff;
+}
+
+.info-columns {
+  display: flex;
+  gap: 80px;
+  color: #ffffff;
+}
+
+.column h3 {
+  font-size: 12px;
+  letter-spacing: 1px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #ffffff;
+}
+
+.column p {
+  margin: 6px 0;
+  font-size: 15px;
+  color: #f8f8f8;
+}
+
+.label {
+  margin-top: 20px;
+  font-size: 12px;
+  font-weight: 600;
+  letter-spacing: 1px;
+  color: #ffffff;
+}
+
+.instagram {
+  color: cornflowerblue;
+}
+
+.information-container {
+  margin-top: 300px;
+}
+
+.icon-img {
+  position: absolute;
+  top: 20px;
+  right: 40px;
+  width: 200px;
+  height: auto;
+  border-radius: 12px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  z-index: 50;
+  margin-top: 140px;
+  margin-right: 300px;
+}

@@ -1,0 +1,42 @@
+th {
+  font-family: "Times New Roman", Times, serif;
+  font-weight: bold;
+  color: blueviolet;
+  background-color: rgb(37, 9, 118);
+  text-align: center;
+  border: 2px solid black;
+  padding: 10px;
+}
+td:first-child {
+  background-color: azure;
+  font-weight: bold;
+  text-align: center;
+  color: blue;
+}
+td {
+  font-family: "Times New Roman", Times, serif;
+  color: black;
+  text-align: center;
+  padding: 8px;
+}
+h1 {
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+  text-align: center;
+  color: cadetblue;
+  font-size: 25px;
+}
+a:link {
+  color: crimson;
+  text-decoration: underline;
+}
+a:visited {
+  color: palevioletred;
+}
+a:active {
+  color: crimson;
+}
+a:hover {
+  background-color: cadetblue;
+  font-size: 18px;
+}
